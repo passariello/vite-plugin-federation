@@ -10,10 +10,10 @@
     "debug": "set DEBUG=vite:deps && vite build"
   },
   "devDependencies": {
-    "vite": "^4.0.5",
+    "vite": "^6.4.2",
     "@vitejs/plugin-vue2": "^2.2.0"
   },
   "dependencies": {
-    "vue": "^2.7.14"
+    "vue": "^3.0.0"
   }
 }
